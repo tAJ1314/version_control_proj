@@ -76,14 +76,14 @@ def time_stats(df):
     print('\nCalculating The Most Frequent Times of Travel...\n')
     start_time = time.time()
 
-    # display the most common month
-
+     # display the most common month
+    print('The most common month is: ',df.month.mode()[0])
 
     # display the most common day of week
-
+    print('The most common day of week is: ', df.day.mode()[0])
 
     # display the most common start hour
-
+    print('The most common hour is: ',df['Start Time'].dt.hour.mode()[0])
 
     print("\nThis took %s seconds." % (time.time() - start_time))
     print('-'*40)
