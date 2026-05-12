@@ -16,15 +16,33 @@ def get_filters():
         (str) day - name of the day of week to filter by, or "all" to apply no day filter
     """
     print('Hello! Let\'s explore some US bikeshare data!')
-    # get user input for city (chicago, new york city, washington). HINT: Use a while loop to handle invalid inputs
-
-
-    # get user input for month (all, january, february, ... , june)
-
-
-    # get user input for day of week (all, monday, tuesday, ... sunday)
-
-
+    months=['All','January', 'February', 'March', 'April', 'May', 'June']
+    days=['All','Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+    print('Hello! Let\'s explore some US bikeshare data!')
+    while True:
+        # get user input for city (chicago, new york city, washington). HINT: Use a while loop to handle invalid inputs
+        city=input('Please enter the name one of the 3 cities (Chicago, New York City, Washington): ').lower()
+        if city not in CITY_DATA:
+            print('There is no city ', city,', please Try Again.')
+            continue
+        else:
+            break
+    while True:
+        # get user input for month (all, january, february, ... , june)
+        month= input('Please enter the month you want filter on from January-June, if you want to show them all enter all: ').title()
+        if month not in months:
+            print('There is no month ', month,', please Try Again.')
+            continue
+        else:
+            break
+    while True:
+        # get user input for day of week (all, monday, tuesday, ... sunday)
+        day=input('Please enter the name of the day, if you want to show them all enter all: ').title()
+        if day not in days:
+            print('There is no day ', day,', please Try Again.')
+            continue
+        else:
+            break
     print('-'*40)
     return city, month, day
 
