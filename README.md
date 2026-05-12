@@ -10,7 +10,8 @@ version_control_project
 This project targets to make an analysis for new_york_city.csv file 
 
 ### Files used
-Include the files used
++ new_york_city.csv
++ bikeshare.py 
 
 ### Credits
 It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
