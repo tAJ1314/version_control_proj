@@ -7,7 +7,7 @@
 version_control_project
 
 ### Description
-Describe what your project is about and what it does
+This project targets to make an analysis for new_york_city.csv file 
 
 ### Files used
 Include the files used
