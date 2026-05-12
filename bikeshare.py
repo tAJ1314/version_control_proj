@@ -58,7 +58,14 @@ def load_data(city, month, day):
     Returns:
         df - Pandas DataFrame containing city data filtered by month and day
     """
-
+    df=pd.read_csv(CITY_DATA[city])
+    df['Start Time']= pd.to_datetime(df['Start Time'])
+    df['month']= df['Start Time'].dt.month_name()
+    df['day']= df['Start Time'].dt.day_name()
+    if day.lower() != 'all':
+        df=df[df['day']==day]
+    if month.lower() != 'all':
+        df=df[df['month']==month]
 
     return df
 
